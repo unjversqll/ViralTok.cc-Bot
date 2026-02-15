@@ -1,0 +1,2 @@
+# ViralTok.cc-Bot
+idrk
